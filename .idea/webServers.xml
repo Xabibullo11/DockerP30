@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="98736349-5b41-4199-80d6-6d1ef20cdbb1" name="xabibullo">
+        <fileTransfer rootFolder="/var/www/" accessType="SFTP" host="185.207.65.205" port="22" sshConfigId="dbf8fb00-3d80-4de8-ad7c-e711b183af54" sshConfig="xabibullo">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

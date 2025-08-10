@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" connectionConfig="{&quot;serverAliveInterval&quot;:300}" host="185.207.65.205" id="dbf8fb00-3d80-4de8-ad7c-e711b183af54" port="22" customName="xabibullo" nameFormat="CUSTOM" username="root" useOpenSSHConfig="true">
+        <option name="customName" value="xabibullo" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
